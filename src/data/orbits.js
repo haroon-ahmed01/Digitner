@@ -34,4 +34,4 @@ export const ORBIT_STYLE = {
 export const GROUP_SHAPE = { consulting: 'hex', apps: 'squircle', sales: 'circle' }
 
 /** product id -> orbit shape */
-export const PRODUCT_SHAPE = { dentexa: 'circle', insurexa: 'shield', payexa: 'hex', interiorexa: 'diamond', leadexa: 'funnel', eventexa: 'ticket', itravel: 'globe', rewardexa: 'octagon' }
+export const PRODUCT_SHAPE = { dentexa: 'circle', insurexa: 'shield', payexa: 'hex', interiorexa: 'diamond', leadexa: 'funnel', eventexa: 'ticket', itravel: 'globe', rewardexa: 'octagon', motexa: 'squircle' }
